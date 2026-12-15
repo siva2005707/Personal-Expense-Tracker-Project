@@ -4,11 +4,10 @@
 expenses = []
 budget = 500
 
-
 def add_expense():
     print("\n--- Add Expense ---")
 
-    date = input("Enter date (12-12-2026): ")
+    date = input("Enter date (13-12-2026): ")
     category = input("Enter category (Food/Travel/Shopping): ")
     amount = float(input("Enter expense amount: "))
     description = input("Enter description: ")
@@ -99,4 +98,5 @@ while True:
         break
 
     else:
-        print("Invalid choice! Please try again.")
+        print("Invalid choice! Please try again.")    
+        print("PERSONAL EXPENSE TRACKER - VERSION 2.0")    
