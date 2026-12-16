@@ -100,3 +100,14 @@ while True:
     else:
         print("Invalid choice! Please try again.")    
         print("PERSONAL EXPENSE TRACKER - VERSION 2.0")    
+food = int(input("Enter food expense: "))
+travel = int(input("Enter travel expense: "))
+shopping = int(input("Enter shopping expense: "))
+
+expenses = [food, travel, shopping]
+
+print("All Expenses:", expenses)
+
+total = sum(expenses)
+
+print("Total Expenses:", total)
